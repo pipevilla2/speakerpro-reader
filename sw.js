@@ -1,8 +1,8 @@
 // Service worker de SpeakerPro Reader (vite.config.ts lo completa al compilar).
 // Primero la copia guardada: la app abre al instante y sin internet, aunque el wifi del salón falle.
 // Cuando hay una versión nueva, el navegador la baja en segundo plano y se usa al volver a abrir la app.
-const CACHE = "spr-a96a8838848b";
-const FILES = ["./","./index.html","./assets/index-zLxZlP0n.js","./assets/index-4UO_sr5D.css","./assets/inter-latin-ext-wght-normal-D1UEuuI2.woff2","./assets/inter-latin-wght-normal-B-_oQOMI.woff2","./fonts/LICENSE-Inter.txt","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-512.png","./manifest.webmanifest"];
+const CACHE = "spr-c1f0e6dc57a9";
+const FILES = ["./","./index.html","./assets/index-BBWYhJ-J.js","./assets/index-zf7ssiQS.css","./assets/inter-latin-ext-wght-normal-D1UEuuI2.woff2","./assets/inter-latin-wght-normal-B-_oQOMI.woff2","./fonts/LICENSE-Inter.txt","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-512.png","./manifest.webmanifest"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
