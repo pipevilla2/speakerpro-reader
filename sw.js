@@ -1,8 +1,8 @@
 // Service worker de SpeakerPro Reader (vite.config.ts lo completa al compilar).
 // Primero la copia guardada: la app abre al instante y sin internet, aunque el wifi del salón falle.
 // Cuando hay una versión nueva, el navegador la baja en segundo plano y se usa al volver a abrir la app.
-const CACHE = "spr-52b1baed89e5";
-const FILES = ["./","./index.html","./assets/index-Du2ZgBkf.js","./assets/index-BuiYsMsc.css","./assets/inter-latin-ext-wght-normal-D1UEuuI2.woff2","./assets/inter-latin-wght-normal-B-_oQOMI.woff2","./fonts/LICENSE-Inter.txt","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-512.png","./manifest.webmanifest"];
+const CACHE = "spr-de5376a7e03b";
+const FILES = ["./","./index.html","./assets/index-COH_ivi3.js","./assets/index-DChmC6R5.css","./assets/inter-latin-ext-wght-normal-D1UEuuI2.woff2","./assets/inter-latin-wght-normal-B-_oQOMI.woff2","./fonts/LICENSE-Inter.txt","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-512.png","./manifest.webmanifest"];
 
 // Al guardar la versión nueva, cada archivo se baja de internet y no de la memoria del navegador: GitHub Pages
 // deja guardar las páginas 10 minutos (max-age=600) y, sin esto, el caché nuevo se quedaba con la página vieja.
